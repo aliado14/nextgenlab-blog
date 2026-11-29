@@ -4,7 +4,8 @@ NextGen Lab blog generator.
 
 Reads articles.json (manifest) + each video's title-description-tags.txt
 from the NextGen Lab workspace, and builds a plain static site:
-  index.html, articles/<slug>.html, assets/thumbs/<slug>.jpg
+  index.html, articles/<slug>.html, assets/thumbs/<slug>.jpg,
+  privacy.html, about.html, contact.html, ads.txt (AdSense placeholder)
 
 Usage:
   python3 generate.py            # build the whole site
@@ -138,13 +139,21 @@ HEADER = """<header class="site-header">
   <nav>
     <a href="{root}index.html">Home</a>
     <a href="{root}index.html#articles">Articles</a>
-    <a href="{root}index.html#about">About Us</a>
+    <a href="{root}about.html">About</a>
+    <a href="{root}contact.html">Contact</a>
+    <a href="{root}privacy.html">Privacy Policy</a>
     <a class="yt-link" href="https://www.youtube.com/@nextgenlab-k8i" target="_blank" rel="noopener">YouTube</a>
   </nav>
 </header>"""
 
 FOOTER = """<footer class="site-footer">
   <p class="footer-brand">NextGen Lab — <span>Tech Tutorials in English</span></p>
+  <nav class="footer-nav">
+    <a href="{root}about.html">About</a> ·
+    <a href="{root}contact.html">Contact</a> ·
+    <a href="{root}privacy.html">Privacy Policy</a> ·
+    <a href="https://www.youtube.com/@nextgenlab-k8i" target="_blank" rel="noopener">YouTube Channel</a>
+  </nav>
   <p>This blog contains AI-generated visuals and synthetic voice (videos).<br>
   Original content by NextGen Lab — made for education, not copied from any channel.<br>
   Research and Direct by @aliadjaffri<br>
@@ -167,7 +176,7 @@ def page(title: str, content: str, root: str, desc: str = "") -> str:
 <main>
 {content}
 </main>
-{FOOTER}
+{FOOTER.format(root=root)}
 <script src="{root}assets/search.js" defer></script>
 </body>
 </html>
@@ -255,8 +264,134 @@ def index_page(articles: list) -> str:
   <h2>About Us</h2>
   <p dir="auto">NextGen Lab is a tech channel with step-by-step guides on AI tools, automation (n8n, AI agents) and useful websites — honest, with no false claims. Every video also gets an article here so you can follow the steps easily.</p>
   <p>Videos: <a href="https://www.youtube.com/@nextgenlab-k8i" target="_blank" rel="noopener">youtube.com/@nextgenlab-k8i</a></p>
+  <p><a href="about.html">More about NextGen Lab →</a></p>
 </section>"""
     return page("NextGen Lab Blog", content, "", "NextGen Lab — tech tutorials, AI tools and automation guides.")
+
+
+YT_URL = "https://www.youtube.com/@nextgenlab-k8i"
+
+
+def static_page(title: str, body_html_content: str, desc: str) -> str:
+    content = f"""<article class="article">
+  <h1>{esc(title)}</h1>
+  <div class="article-body">
+{body_html_content}
+  </div>
+</article>"""
+    return page(title, content, "", desc)
+
+
+def privacy_page() -> str:
+    body = """<p><em>Last updated: November 29, 2026</em></p>
+<p>This Privacy Policy explains what information is collected when you visit the
+NextGen Lab blog (this website), how it is used, and the choices you have.
+This is a small educational blog linked to the
+<a href="https://www.youtube.com/@nextgenlab-k8i" target="_blank" rel="noopener">NextGen Lab YouTube channel</a>.</p>
+
+<h2>Information we collect</h2>
+<p>This website is a static blog. We do not run user accounts, comment forms,
+or sign-up forms, and we do not ask you for personal information such as your
+name, email address, or phone number.</p>
+<p>Like most websites, the hosting provider may automatically record standard
+technical information in server logs — for example your IP address, browser
+type, the pages you visit, and the time of your visit. This is used only for
+security and basic statistics.</p>
+
+<h2>Cookies</h2>
+<p>This site uses cookies. Cookies are small text files stored on your device
+by your browser. We use cookies to understand how visitors use the site
+(analytics) and to serve advertising (see the next section). You can disable
+cookies at any time in your browser settings; the articles will still work.</p>
+
+<h2>Google AdSense and advertising cookies</h2>
+<p>This site uses Google AdSense to show advertisements. Third-party vendors,
+including Google, use cookies to serve ads based on a user's prior visits to
+this website or other websites.</p>
+<p>Google's use of advertising cookies enables it and its partners to serve
+ads to visitors based on their visit to this site and/or other sites on the
+Internet. You may opt out of personalized advertising by visiting
+<a href="https://www.google.com/settings/ads" target="_blank" rel="noopener">Google Ads Settings</a>.
+You can also opt out of some third-party vendors' use of cookies for
+personalized advertising at
+<a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener">www.aboutads.info/choices</a>.</p>
+<p>We do not sell your personal data to anyone.</p>
+
+<h2>External links</h2>
+<p>Our articles link to YouTube videos and to the official websites of the
+tools discussed in those videos. We are not responsible for the privacy
+practices of those external websites. Please read their own privacy policies.</p>
+
+<h2>Children's privacy</h2>
+<p>This website is not directed at children under 13, and we do not knowingly
+collect personal information from children.</p>
+
+<h2>Changes to this policy</h2>
+<p>We may update this Privacy Policy from time to time. Any changes will be
+posted on this page with a new "last updated" date.</p>
+
+<h2>Contact</h2>
+<p>If you have a question about this Privacy Policy, please contact us through
+our <a href="https://www.youtube.com/@nextgenlab-k8i" target="_blank" rel="noopener">YouTube channel</a>
+by leaving a comment on any video. See also our <a href="contact.html">Contact page</a>.</p>"""
+    return static_page(
+        "Privacy Policy", body,
+        "NextGen Lab blog privacy policy — cookies, Google AdSense advertising, and your choices.")
+
+
+def about_page() -> str:
+    body = """<p><strong>NextGen Lab</strong> is a tech channel that publishes step-by-step
+guides on AI tools, automation (such as n8n and AI agents), and useful
+websites. Our videos are made for beginners: clear steps, honest limits, and
+no false claims — if something is not really free, or only works in some
+countries, we say so in the video.</p>
+
+<h2>What you will find here</h2>
+<p>This website is the companion blog of the
+<a href="https://www.youtube.com/@nextgenlab-k8i" target="_blank" rel="noopener">NextGen Lab YouTube channel</a>.
+Every video gets an article here with the full written steps, the video
+chapters, and the official links to the tools mentioned in the video — so you
+can watch the video, then follow the steps at your own pace and find every
+tool link in one place.</p>
+
+<h2>Our approach</h2>
+<p>All content is original and made for education. We only show legitimate,
+official methods — no bypasses, no fake "free" tricks, and no earnings
+guarantees. Videos use AI-generated visuals and synthetic voice, and this is
+disclosed on every video and article.</p>
+
+<h2>Watch and follow</h2>
+<p>New tutorials are published on YouTube:
+<a href="https://www.youtube.com/@nextgenlab-k8i" target="_blank" rel="noopener">youtube.com/@nextgenlab-k8i</a>.
+Subscribe there to get every new video, and check back here for the matching
+article with all the links.</p>
+
+<p>Research and Direct by @aliadjaffri<br>
+© All rights reserved by @aliadjaffri</p>"""
+    return static_page(
+        "About NextGen Lab", body,
+        "About NextGen Lab — honest AI tools and automation tutorials, with an article and official links for every video.")
+
+
+def contact_page() -> str:
+    body = """<p>The best way to contact NextGen Lab is through our YouTube channel.
+Leave a comment on any video and we read and reply to comments there.</p>
+
+<p><a class="yt-btn" href="https://www.youtube.com/@nextgenlab-k8i" target="_blank" rel="noopener">▶ NextGen Lab on YouTube</a></p>
+
+<p>Questions about a specific tutorial? Comment on that video — it helps other
+viewers with the same question too. For topics you would like us to cover in a
+future video, comment on the latest video and tell us what you want to learn.</p>"""
+    return static_page(
+        "Contact", body,
+        "Contact NextGen Lab through the YouTube channel — comment on any video.")
+
+
+ADS_TXT = """# ads.txt for the NextGen Lab blog
+# After Google AdSense approval, replace these comment lines with the real
+# publisher line from your own AdSense account (AdSense > Sites > ads.txt).
+# Never use anyone else's publisher ID.
+"""
 
 
 def main():
@@ -292,7 +427,11 @@ def main():
         shutil.copyfile(thumb_src, SITE / "assets" / "thumbs" / f"{a['slug']}.jpg")
         (SITE / "articles" / f"{a['slug']}.html").write_text(article_page(a, m), encoding="utf-8")
     (SITE / "index.html").write_text(index_page(built), encoding="utf-8")
-    print(f"Built {len(built)} articles + index.html")
+    (SITE / "privacy.html").write_text(privacy_page(), encoding="utf-8")
+    (SITE / "about.html").write_text(about_page(), encoding="utf-8")
+    (SITE / "contact.html").write_text(contact_page(), encoding="utf-8")
+    (SITE / "ads.txt").write_text(ADS_TXT, encoding="utf-8")
+    print(f"Built {len(built)} articles + index.html + privacy/about/contact + ads.txt")
 
 
 if __name__ == "__main__":

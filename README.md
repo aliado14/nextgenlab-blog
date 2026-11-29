@@ -7,6 +7,10 @@ step needed to view. Built 2026-11-29.
 ## Files
 - `index.html` — home page (article cards + search + about)
 - `articles/<slug>.html` — one page per video
+- `privacy.html` — Privacy Policy (required for AdSense)
+- `about.html` — About NextGen Lab
+- `contact.html` — Contact (via YouTube channel; no email published)
+- `ads.txt` — AdSense placeholder (comment only until Ameer adds his real publisher line)
 - `assets/style.css`, `assets/search.js`, `assets/thumbs/*.jpg`
 - `articles.json` — manifest of articles (one of the two files you edit to add one)
 - `translations_en.json` — English title/body/chapters per article slug
@@ -64,6 +68,37 @@ python3 -m http.server 8000
 
 After deploying, add the blog link to the YouTube channel About section and
 video descriptions. Custom domain can be attached later (paid, optional).
+
+## AdSense (ads on the website — Ameer must do these steps himself)
+The site is prepared for Google AdSense: Privacy Policy page, About page,
+Contact page, and a placeholder `ads.txt`. The AdSense application itself
+involves identity and payment details, so **only Ameer can do it** — nobody
+else should apply in his name.
+
+Steps for Ameer:
+1. Go to <https://adsense.google.com> and sign in with his own Google account
+   (the same account used for the YouTube channel is fine).
+2. Sign up for AdSense and add this website's URL. Fill in the identity and
+   payment information himself, exactly as asked.
+3. Verify site ownership: AdSense will give a verification code/snippet or
+   an ads.txt instruction. If it asks to paste a code into the site, ask
+   Muse to add that exact code (it goes in `generate.py`'s page template),
+   then re-run `python3 generate.py` and re-deploy.
+4. Wait for Google's review. This can take a few days to a few weeks.
+5. After approval: copy the real publisher line from the AdSense account
+   (AdSense → Sites → ads.txt) into `ads.txt`, replacing the placeholder
+   comments, and ask Muse to add the AdSense ad code to the pages.
+   Re-run `python3 generate.py` and re-deploy so the live `ads.txt` updates.
+
+Honest notes:
+- Approval needs sufficient original content and real visitor traffic. A new
+  site with few articles and little traffic is often rejected the first time
+  or needs weeks/months of new articles + traffic before it qualifies.
+  Keep publishing an article per video and sharing the blog link.
+- AdSense pays out only after the balance reaches **$100**, and Google mails
+  a PIN to the payment address for verification before the first payout.
+- Income starts small and depends on traffic. Ads are a long-term bonus,
+  not quick money.
 
 ## Notes
 - Article text is the English translation of each video's own description

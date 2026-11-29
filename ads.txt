@@ -1,0 +1,4 @@
+# ads.txt for the NextGen Lab blog
+# After Google AdSense approval, replace these comment lines with the real
+# publisher line from your own AdSense account (AdSense > Sites > ads.txt).
+# Never use anyone else's publisher ID.
