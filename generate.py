@@ -11,7 +11,11 @@ Usage:
   python3 generate.py --check    # only parse + report, write nothing
 
 To add an article: add one entry to articles.json (slug, metadata path,
-video url or null, date, thumbnail path) and re-run. See README.md.
+video url or null, date, thumbnail path), add its English text to
+translations_en.json (title, body, chapters), and re-run. See README.md.
+The site is FULL ENGLISH (Ameer instruction 2026-11-29): title/body/
+chapters come from translations_en.json; links/tags/hashtags are still
+parsed from the video metadata.
 """
 import html
 import json
@@ -140,7 +144,7 @@ HEADER = """<header class="site-header">
 </header>"""
 
 FOOTER = """<footer class="site-footer">
-  <p class="footer-brand">NextGen Lab — <span>Tech Tutorials Urdu/Hindi Mein</span></p>
+  <p class="footer-brand">NextGen Lab — <span>Tech Tutorials in English</span></p>
   <p>This blog contains AI-generated visuals and synthetic voice (videos).<br>
   Original content by NextGen Lab — made for education, not copied from any channel.<br>
   Research and Direct by @aliadjaffri<br>
@@ -150,7 +154,7 @@ FOOTER = """<footer class="site-footer">
 
 def page(title: str, content: str, root: str, desc: str = "") -> str:
     return f"""<!DOCTYPE html>
-<html lang="ur">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -180,7 +184,7 @@ def article_page(a: dict, m: dict) -> str:
     else:
         video_block = f"""<div class="video-card soon">
   <img src="{root}assets/thumbs/{a['slug']}.jpg" alt="{esc(m['title'])}">
-  <span class="soon-badge"><span>Video Jald Aa Rahi Hai</span> — {a['date']}</span>
+  <span class="soon-badge"><span>Video Coming Soon</span> — {a['date']}</span>
 </div>"""
     chapters_html = ""
     if m["chapters"]:
@@ -222,7 +226,7 @@ def article_page(a: dict, m: dict) -> str:
 def index_page(articles: list) -> str:
     cards = []
     for a, m in articles:
-        badge = "" if a.get("video_url") else f'<span class="soon-badge"><span>Jald Aa Rahi Hai</span> · {a["date"]}</span>'
+        badge = "" if a.get("video_url") else f'<span class="soon-badge"><span>Coming Soon</span> · {a["date"]}</span>'
         search_text = esc((m["title"] + " " + m["tags"]).lower())
         cards.append(f"""<article class="card" data-search="{search_text}">
   <a href="articles/{a['slug']}.html">
@@ -234,35 +238,49 @@ def index_page(articles: list) -> str:
 </article>""")
     content = f"""<section class="hero">
   <h1>NextGen Lab Blog</h1>
-  <p dir="auto">Har video ka mukammal article — Urdu/Hindi tech tutorials, AI tools, automation aur sachai wali guides. Video dekhein, article parhein, steps follow karein.</p>
+  <p dir="auto">A complete article for every video — tech tutorials, AI tools, automation and honest guides. Watch the video, read the article, follow the steps.</p>
   <p><a class="yt-btn" href="https://www.youtube.com/@nextgenlab-k8i" target="_blank" rel="noopener">▶ YouTube Channel — NextGen Lab</a></p>
 </section>
 <section id="articles">
   <h2>Latest Articles</h2>
   <div class="search-box">
-    <input id="search" type="search" placeholder="Search karein… (n8n, Claude, AI)" aria-label="Search articles">
+    <input id="search" type="search" placeholder="Search… (n8n, Claude, AI)" aria-label="Search articles">
   </div>
   <div class="grid">
 {chr(10).join(cards)}
   </div>
-  <p id="no-results" hidden>Koi article nahi mila.</p>
+  <p id="no-results" hidden>No article found.</p>
 </section>
 <section id="about" class="about">
   <h2>About Us</h2>
-  <p dir="auto">NextGen Lab ek Urdu/Hindi tech channel hai jahan AI tools, automation (n8n, AI agents) aur useful websites ki step-by-step guides milti hain — sachai ke saath, koi jhoota dawa nahi. Har video ke saath yahan us ka article bhi milta hai taake aap steps asani se follow kar saken.</p>
+  <p dir="auto">NextGen Lab is a tech channel with step-by-step guides on AI tools, automation (n8n, AI agents) and useful websites — honest, with no false claims. Every video also gets an article here so you can follow the steps easily.</p>
   <p>Videos: <a href="https://www.youtube.com/@nextgenlab-k8i" target="_blank" rel="noopener">youtube.com/@nextgenlab-k8i</a></p>
 </section>"""
-    return page("NextGen Lab Blog", content, "", "NextGen Lab — Urdu/Hindi tech tutorials, AI tools and automation guides.")
+    return page("NextGen Lab Blog", content, "", "NextGen Lab — tech tutorials, AI tools and automation guides.")
 
 
 def main():
     check_only = "--check" in sys.argv
     manifest = json.loads((SITE / "articles.json").read_text(encoding="utf-8"))
+    translations = {}
+    tr_path = SITE / "translations_en.json"
+    if tr_path.exists():
+        translations = json.loads(tr_path.read_text(encoding="utf-8"))
     built = []
     for a in manifest:
         meta_path = META_ROOT / a["metadata"]
         text = meta_path.read_text(encoding="utf-8")
         m = parse_metadata(text)
+        tr = translations.get(a["slug"])
+        if tr:
+            if tr.get("title"):
+                m["title"] = tr["title"]
+            if tr.get("body"):
+                m["body"] = tr["body"]
+            if tr.get("chapters") is not None:
+                m["chapters"] = [tuple(c) for c in tr["chapters"]]
+        else:
+            print(f"WARN {a['slug']}: no English translation in translations_en.json")
         if not m["title"]:
             print(f"WARN {a['slug']}: no title parsed from {a['metadata']}")
         built.append((a, m))
