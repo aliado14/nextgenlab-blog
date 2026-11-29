@@ -103,6 +103,9 @@ hr { border: none; border-top: 1px solid var(--border); margin: 24px 0; }
   text-align: center; color: var(--muted); font-size: 14px; background: rgba(10,22,40,.95);
 }
 .footer-brand { color: var(--text); font-weight: 600; }
+.footer-nav { margin: 10px 0; }
+.footer-nav a { color: var(--muted); text-decoration: none; }
+.footer-nav a:hover { color: var(--yellow); }
 
 @media (max-width: 560px) {
   .site-header { justify-content: center; text-align: center; }
