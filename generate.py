@@ -29,6 +29,17 @@ SITE = Path(__file__).resolve().parent
 WORKSPACE = SITE.parent  # ~/workspace
 META_ROOT = WORKSPACE / "youtube-nextgenlab"
 
+# Google Analytics 4 (property "NextGen Lab Blog")
+GA_MEASUREMENT_ID = "G-Z05J0QFKMC"
+GA_SNIPPET = f"""<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id={GA_MEASUREMENT_ID}"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){{dataLayer.push(arguments);}}
+  gtag('js', new Date());
+  gtag('config', '{GA_MEASUREMENT_ID}');
+</script>"""
+
 FOOTER_LINES = [
     "This video contains AI-generated visuals and synthetic voice.",
     "Original content by NextGen Lab — made for education, not copied from any channel.",
@@ -165,6 +176,7 @@ def page(title: str, content: str, root: str, desc: str = "") -> str:
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
+{GA_SNIPPET}
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(title)} — NextGen Lab</title>

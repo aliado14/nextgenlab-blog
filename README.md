@@ -100,6 +100,22 @@ Honest notes:
 - Income starts small and depends on traffic. Ads are a long-term bonus,
   not quick money.
 
+## Analytics (traffic measurement)
+Google Analytics 4 is installed on every page via `generate.py`
+(`GA_MEASUREMENT_ID` constant at the top of the file, added to the shared
+page template's `<head>`, so future regenerations keep it automatically).
+
+- Property: **NextGen Lab Blog**
+- Measurement ID: **G-Z05J0QFKMC**
+- View traffic at <https://analytics.google.com> (sign in with the Google
+  account that owns the property): visitors, where they came from, and
+  which articles get read most.
+- Data starts flowing only after the updated pages are deployed live.
+  The **Realtime** report shows visitors within minutes of the tag going
+  live; standard reports take **24–48 hours** to fill in.
+- To change the ID later: edit `GA_MEASUREMENT_ID` in `generate.py`,
+  re-run `python3 generate.py`, and re-deploy.
+
 ## Notes
 - Article text is the English translation of each video's own description
   metadata (`translations_en.json`) — faithful, no invented content.
