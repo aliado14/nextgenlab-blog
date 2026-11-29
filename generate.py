@@ -132,15 +132,15 @@ HEADER = """<header class="site-header">
   <a class="brand" href="{root}index.html"><span class="logo">NGL</span>
     <span class="brand-name">NextGen Lab</span></a>
   <nav>
-    <a href="{root}index.html">ہوم</a>
-    <a href="{root}index.html#articles">مضامین</a>
-    <a href="{root}index.html#about">ہمارے بارے میں</a>
+    <a href="{root}index.html">Home</a>
+    <a href="{root}index.html#articles">Articles</a>
+    <a href="{root}index.html#about">About Us</a>
     <a class="yt-link" href="https://www.youtube.com/@nextgenlab-k8i" target="_blank" rel="noopener">YouTube</a>
   </nav>
 </header>"""
 
 FOOTER = """<footer class="site-footer">
-  <p class="footer-brand">NextGen Lab — <span lang="ur" dir="rtl">اردو/ہندی میں ٹیک ٹیوٹوریلز</span></p>
+  <p class="footer-brand">NextGen Lab — <span>Tech Tutorials Urdu/Hindi Mein</span></p>
   <p>This blog contains AI-generated visuals and synthetic voice (videos).<br>
   Original content by NextGen Lab — made for education, not copied from any channel.<br>
   Research and Direct by @aliadjaffri<br>
@@ -175,12 +175,12 @@ def article_page(a: dict, m: dict) -> str:
     if a.get("video_url"):
         video_block = f"""<a class="video-card" href="{a['video_url']}" target="_blank" rel="noopener">
   <img src="{root}assets/thumbs/{a['slug']}.jpg" alt="{esc(m['title'])}">
-  <span class="play-btn">▶ <span lang="ur" dir="rtl">ویڈیو دیکھیں</span></span>
+  <span class="play-btn">▶ <span>Watch Video</span></span>
 </a>"""
     else:
         video_block = f"""<div class="video-card soon">
   <img src="{root}assets/thumbs/{a['slug']}.jpg" alt="{esc(m['title'])}">
-  <span class="soon-badge"><span lang="ur" dir="rtl">ویڈیو جلد آ رہی ہے</span> — {a['date']}</span>
+  <span class="soon-badge"><span>Video Jald Aa Rahi Hai</span> — {a['date']}</span>
 </div>"""
     chapters_html = ""
     if m["chapters"]:
@@ -188,7 +188,7 @@ def article_page(a: dict, m: dict) -> str:
             f'<li><span class="ts">{esc(t)}</span> <span dir="auto">{esc(name)}</span></li>'
             for t, name in m["chapters"])
         chapters_html = f"""<section class="chapters">
-<h2 lang="ur" dir="rtl">ابواب</h2>
+<h2>Chapters</h2>
 <ol>{items}</ol>
 </section>"""
     links_html = ""
@@ -197,13 +197,13 @@ def article_page(a: dict, m: dict) -> str:
             f'<li><a href="{esc(u)}" target="_blank" rel="noopener">{esc(u)}</a></li>'
             for u in m["links"])
         links_html = f"""<section class="official-links">
-<h2 lang="ur" dir="rtl">آفیشل لنکس</h2>
+<h2>Official Links</h2>
 <ul>{items}</ul>
 </section>"""
     tags_html = f'<p class="tags" dir="ltr">{esc(m["tags"])}</p>' if m["tags"] else ""
     footer_lines = "<br>\n".join(esc(x) for x in FOOTER_LINES)
     content = f"""<article class="article">
-  <p class="back"><a href="{root}index.html">← <span lang="ur" dir="rtl">تمام مضامین</span></a></p>
+  <p class="back"><a href="{root}index.html">← <span>All Articles</span></a></p>
   <h1 dir="auto">{esc(m['title'])}</h1>
   <p class="meta"><time datetime="{a['date']}">{a['date']}</time> · NextGen Lab</p>
   {video_block}
@@ -222,7 +222,7 @@ def article_page(a: dict, m: dict) -> str:
 def index_page(articles: list) -> str:
     cards = []
     for a, m in articles:
-        badge = "" if a.get("video_url") else f'<span class="soon-badge"><span lang="ur" dir="rtl">جلد آ رہی ہے</span> · {a["date"]}</span>'
+        badge = "" if a.get("video_url") else f'<span class="soon-badge"><span>Jald Aa Rahi Hai</span> · {a["date"]}</span>'
         search_text = esc((m["title"] + " " + m["tags"]).lower())
         cards.append(f"""<article class="card" data-search="{search_text}">
   <a href="articles/{a['slug']}.html">
@@ -233,22 +233,22 @@ def index_page(articles: list) -> str:
   </a>
 </article>""")
     content = f"""<section class="hero">
-  <h1 lang="ur" dir="rtl">نیکسٹ جین لیب بلاگ</h1>
+  <h1>NextGen Lab Blog</h1>
   <p dir="auto">Har video ka mukammal article — Urdu/Hindi tech tutorials, AI tools, automation aur sachai wali guides. Video dekhein, article parhein, steps follow karein.</p>
   <p><a class="yt-btn" href="https://www.youtube.com/@nextgenlab-k8i" target="_blank" rel="noopener">▶ YouTube Channel — NextGen Lab</a></p>
 </section>
 <section id="articles">
-  <h2 lang="ur" dir="rtl">تازہ ترین مضامین</h2>
+  <h2>Latest Articles</h2>
   <div class="search-box">
-    <input id="search" type="search" placeholder="تلاش کریں… (n8n, Claude, AI)" aria-label="Search articles">
+    <input id="search" type="search" placeholder="Search karein… (n8n, Claude, AI)" aria-label="Search articles">
   </div>
   <div class="grid">
 {chr(10).join(cards)}
   </div>
-  <p id="no-results" hidden lang="ur" dir="rtl">کوئی مضمون نہیں ملا۔</p>
+  <p id="no-results" hidden>Koi article nahi mila.</p>
 </section>
 <section id="about" class="about">
-  <h2 lang="ur" dir="rtl">ہمارے بارے میں</h2>
+  <h2>About Us</h2>
   <p dir="auto">NextGen Lab ek Urdu/Hindi tech channel hai jahan AI tools, automation (n8n, AI agents) aur useful websites ki step-by-step guides milti hain — sachai ke saath, koi jhoota dawa nahi. Har video ke saath yahan us ka article bhi milta hai taake aap steps asani se follow kar saken.</p>
   <p>Videos: <a href="https://www.youtube.com/@nextgenlab-k8i" target="_blank" rel="noopener">youtube.com/@nextgenlab-k8i</a></p>
 </section>"""
