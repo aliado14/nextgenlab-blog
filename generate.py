@@ -262,6 +262,16 @@ def index_page(articles: list) -> str:
   <p dir="auto">A complete article for every video — tech tutorials, AI tools, automation and honest guides. Watch the video, read the article, follow the steps.</p>
   <p><a class="yt-btn" href="https://www.youtube.com/@nextgenlab-k8i" target="_blank" rel="noopener">▶ YouTube Channel — NextGen Lab</a></p>
 </section>
+<section id="latest-videos">
+  <h2>Latest Videos</h2>
+  <ul class="video-list">
+    <li><a href="https://youtu.be/BHdue-IC9ks" target="_blank" rel="noopener">n8n FREE AI Agent — Nod Personal Agent (Urdu Tutorial)</a></li>
+    <li><a href="https://youtu.be/8cKYKOcd0F8" target="_blank" rel="noopener">n8n Kya Hai? 5 Minute Mein Complete Automation</a></li>
+    <li><a href="https://youtu.be/ZyijXMLSMlY" target="_blank" rel="noopener">NextGen Lab — Channel Promo 2026</a></li>
+    <li><a href="https://youtu.be/Aq91x5JGzpM" target="_blank" rel="noopener">ChatGPT Plus FREE? Academic Researchers Program — The Truth</a></li>
+    <li><a href="https://youtube.com/shorts/lDy1oM-XrZw" target="_blank" rel="noopener">n8n vs Zapier — Which One Is FREE?</a></li>
+  </ul>
+</section>
 <section id="articles">
   <h2>Latest Articles</h2>
   <div class="search-box">

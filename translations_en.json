@@ -1,1 +1,505 @@
-{"claude-animated-videos-free":{"body":"How do you make animated videos with Claude for FREE? Understand the honest way step by step in this video — no false claims.\n\n⚠️ HONEST NOTE (must read): Claude alone does NOT render video. Claude writes the script, storyboard and code (text out). The actual video is rendered on your own computer by free tools — Remotion / Manim + FFmpeg. The voice comes separately (your own voice or free TTS). The automatic Claude Code method needs a PAID plan; the free method is manual copy-paste (Claude free chat + your own PC).\n\nUnderstand in simple language in this video:\n✅ The truth: Claude is not a video model, it writes code\n✅ Full workflow: Script → Storyboard → Code → Render\n✅ Step 1: Write the brief (audience, time, 9:16, style)\n✅ Step 2: Script from Claude free chat (prompt file comes with the video)\n✅ Step 3: Storyboard table first, code later\n✅ Step 4: Remotion vs Manim — which tool, when?\n✅ Step 5: Test the first scene, then move ahead\n✅ Step 6: Voice + captions\n✅ Step 7: Render a 1080x1920 MP4 with FFmpeg\n✅ Limits: Claude Code is paid, free chat limits, check your facts\n\nIn the next video we will build the first animated scene. Subscribe to NextGen Lab!\n\n#ClaudeAI #AnimatedVideo #FreeAI #Remotion #Manim #NextGenLab #Tech","chapters":[["0:00","Hook — Animated Video with Claude for FREE?"],["0:20","The Truth — Claude Does Not Make Videos"],["0:39","The Full Workflow"],["0:56","Step 1 — Write the Brief"],["1:16","Step 2 — Script (Claude Free Chat)"],["1:35","Step 3 — Storyboard Table"],["1:54","Step 4 — Choose a Tool (Remotion vs Manim)"],["2:19","Step 5 — Test the First Scene"],["2:37","Step 6 — Voice + Captions"],["2:55","Step 7 — Render MP4 (FFmpeg)"],["3:14","Mistakes / Limits — Be Careful"],["3:31","Summary + Subscribe"]],"title":"Animated Videos with Claude for FREE | The Honest Way, Step by Step 2026"},"claude-code-free-guide":{"body":"Is Claude Code FREE? The truth is: Claude Code has no free tier. The free plan is only for chat.\n\nUnderstand in simple language in this video:\n✅ Answer: Claude Code is not included in the free plan\n✅ What does Claude Code do? Reads code, edits files, runs commands\n✅ $0 start: coding with free chat (manual method — this is not Claude Code)\n✅ First step: free account + your first code prompt, step by step\n✅ Console test credit: a small one-time credit, not monthly (check the dashboard)\n✅ Open Source program: for qualifying maintainers, spots are limited\n✅ Cheapest legit option: Pro $20/month (Nov 2026; yearly ~$17/month)\n✅ API pay-per-token + spend cap safety\n⚠️ Scam warning: \"Unlimited free tokens\" and shared accounts are lies — your account can get banned\n\n⚠️ Prices are from November 2026 and can change. Always check the official pricing page before buying:\nClaude Pricing: https://claude.com/pricing\nClaude for Open Source: verify eligibility on the official site (spots limited)\n\nSubscribe to NextGen Lab — truth in every video, no scams!\n\n#ClaudeCode #ClaudeAI #AIcoding #NextGenLab #Tech #Beginner","chapters":[["00:00","Claude Code FREE? The Truth"],["00:18","Answer: Not in the Free Plan"],["00:35","What Claude Code Does"],["00:50","Coding with Free Chat (Manual)"],["01:05","First Step: Free Account + Prompt"],["01:24","Console Test Credit (One-Time)"],["01:41","Open Source Program"],["01:58","Cheapest Option: Pro $20"],["02:16","API Pay-Per-Token + Spend Cap"],["02:32","Scam Warning"],["02:49","Which Option Is Right for You"],["03:04","Summary + Subscribe"]],"title":"Claude Code FREE? The Truth | Start from $0, Pro $20 Guide 2026"},"gemini-neon-explained":{"body":"Google's new AI model Gemini 4 Neon is here — but is it FREE? In this video we share the full truth from verified information on the official Google blog: what Neon is, how it differs from Hydrogen and Carbon, the API price ($3/$15 per 1M tokens, 1M context), who gets it in the Gemini app, and what free users get. No bypass tricks, only the truth.\n\nAt the end of the video there is a 5-point final checklist so you can decide yourself whether Neon is right for you.\n\nNote: Benchmark scores are Google/vendor-reported. Prices and access can change — check the official page. Screens are recreated, with dummy data.\n\nOfficial source:\nhttps://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/\nGemini app: https://gemini.google.com\nGoogle AI Studio: https://aistudio.google.com\n\nLanguage: English article (video: Urdu/Hindi)\nAI disclosure: Yes (AI voice + AI images + recreated screens)\nCategory: Science & Technology\nMade for kids: No\n\n────────────────────\nThis video contains AI-generated visuals and synthetic voice.\nOriginal content by NextGen Lab — made for education, not copied from any channel.\nResearch and Direct by @aliadjaffri\n© All rights reserved by @aliadjaffri\n\n#GeminiNeon #Gemini4 #GoogleAI #AIModels #NextGenLab #AIExplained","chapters":[["00:00","Neon Is Here — Free or Paid?"],["00:22","First, the Truth: It Is Not Free"],["00:41","What is Gemini 4 Neon?"],["01:00","Hydrogen vs Neon vs Carbon"],["01:18","API Price: $3/$15, 1M Context"],["01:37","Who Gets It in the Gemini App?"],["01:52","Access for Developers"],["02:09","What Can It Do in Coding?"],["02:27","Knowledge Work: Reports, PDFs, Charts"],["02:44","Science and Research"],["03:02","The Benchmark Truth"],["03:17","Cyber Defense (Fairwind)"],["03:31","Thinking Levels and Cost"],["03:47","What Do Free Users Get?"],["04:03","The Verdict: Who Is It For?"],["04:20","Final Checklist"]],"title":"What is Gemini 4 Neon? | Google's New Model — Free or Paid? The Truth"},"gpt-62-astra-vs-sol":{"body":"OpenAI's new models GPT-6.2 Astra and GPT-6.2 Sol are here — but which model is best for you? Watch the full comparison in this video: launch details, what Astra vs Sol do, API prices ($8 vs $2), coding performance, the Chat tab update, and what you get on which plan. There is also a final checklist at the end so you can decide yourself.\n\nNote: All benchmark numbers in this video are OpenAI's own (vendor-reported). Prices keep changing — always check the official pricing page before use. These models are for paid plans (Plus/Pro/Business/Enterprise/Edu); they are not available on Free/Go plans yet. Screens shown in the video are recreated demos (dummy data only).\n\nOFFICIAL LINKS (official sources only)\nOpenAI Blog — Introducing GPT-6.2 Astra and Sol: https://openai.com/index/introducing-gpt-6-2-astra-sol/\nOpenAI Community — GPT-6.2 Astra and Sol are now available: https://community.openai.com/t/gpt-6-2-astra-and-sol-are-now-available/1417531\n\n────────────────────\nThis video contains AI-generated visuals and synthetic voice.\nOriginal content by NextGen Lab — made for education, not copied from any channel.\nResearch and Direct by @aliadjaffri\n© All rights reserved by @aliadjaffri\n\n#GPT62 #ChatGPT #OpenAI #AstraVsSol #NextGenLab #AIComparison","chapters":[["0:00","Which One Is Best?"],["0:25","Launch Details — 17 Nov 2026"],["0:51","What is Astra?"],["1:16","What Astra Does"],["1:39","Astra Pricing ($8/$40)"],["2:05","What is Sol?"],["2:32","Sol's Coding"],["2:57","Sol Pricing ($2/$10)"],["3:22","Full Comparison"],["3:46","Chat Tab Update — 23 Nov"],["4:15","Who Gets It? (Plans)"],["4:39","How to Decide?"],["5:02","The Benchmark Truth"],["5:25","Safety and Limits"],["5:52","The Cost Breakdown"],["6:16","Full Summary (Final Checklist)"]],"title":"GPT-6.2 Astra vs Sol | The New ChatGPT Models — Which One Is Best?"},"n8n-kya-hai":{"body":"What is n8n and how does automation work? In this video you will understand in simple language:\nwhat a Trigger is, how Actions / Nodes work, and how to add an AI Agent to a workflow.\n\nIf you are a beginner and want to learn automation without code, this video is for you.\n\nTell us in the comments: what is the first task you would like to automate with n8n?\n\n#n8n #n8nAutomation #AIAutomation #NoCode #NextGenLab","chapters":[["00:00","What is n8n?"],["00:30","Workflow, Trigger and Nodes"],["01:15","Data in the form of items"],["02:00","Gmail, Google Sheets and HTTP Request example"],["02:40","AI Agent and IF node"],["03:00","Summary — Trigger -> Nodes -> Result"]],"title":"What is n8n? Complete Automation in 5 Minutes | n8n Tutorial for Beginners"},"n8n-vs-zapier":{"body":"n8n vs Zapier — which one is FREE and which one will cost you more?\n\nIn this video, understand in simple language:\n✅ What is Zapier? 10,000+ apps, no-code\n✅ Zapier pricing: FREE 100 tasks, $19.99 / 750 tasks\n✅ What is n8n? Self-host FREE, unlimited\n✅ n8n pricing: Cloud €20 / 2,500 executions\n✅ AI Agent in both — which is cheaper?\n✅ The verdict: which one for beginners, which one for free power?\n\n⚠️ Prices are from November 2026 and can change. Always check the official pricing pages before deciding:\nn8n: https://n8n.io/pricing\nZapier: https://zapier.com/pricing\n\nIn the next video we will build our first automation in n8n. Subscribe to NextGen Lab!\n\n#n8n #Zapier #Automation #AI #NextGenLab #Tech","chapters":[],"title":"n8n vs Zapier | Which One Is FREE? Beginners Guide 2026"},"nod-personal-ai-agent":{"body":"n8n FREE AI Agent — what is Nod and how do you set it up?\n\nUnderstand step by step in this video:\n✅ What is Nod? (a standalone app, separate from n8n)\n✅ What can Nod do? Gmail, Calendar, Browser, Files\n✅ Step 1: System check (Mac macOS 14+, Windows 11 + WSL2)\n✅ Step 2: Download only from nod.n8n.io\n✅ Step 3: Install + Get Started\n✅ Step 4: Connect a model — FREE Ollama vs Paid API/Plan (the app is free, the model may cost extra)\n✅ Step 5: Connect apps (Gmail, Google Calendar, Slack)\n✅ Step 6: First task (invoice reminder / meeting brief)\n✅ Safety: Nod asks first, Vault backup, never share your keys\n\n⚠️ Check the official site, the preview changes fast: Nod is still a research preview (fast changes came in Nov 2026). Always check the latest version on the official site:\nDownload: https://nod.n8n.io\nDocs: https://nod.n8n.io/docs/\nCode: https://github.com/n8n-io/nod\n\nFirst understand n8n: Sample 01 n8n tutorial (YouTube 8cKYKOcd0F8)\n\nNext video: a complete WhatsApp Automation Bot with n8n, step by step. Subscribe to NextGen Lab!\n\n#n8n #Nod #AIAgent #FreeAI #Automation #NextGenLab #Tech","chapters":[["0:00","Hook — Nod FREE Agent"],["0:17","What is Nod? (Not n8n)"],["0:38","What can Nod do?"],["0:56","Step 1 — System Check"],["1:16","Step 2 — Download"],["1:36","Step 3 — Install / Get Started"],["1:54","Step 4 — Connect a Model (FREE Ollama vs Paid)"],["2:12","Step 5 — Connect Apps"],["2:29","Step 6 — First Task"],["2:47","Safety — Vault & Keys"],["3:03","Pro Tip — Laptop Sleep / Research Preview"],["3:20","Summary + Subscribe"]],"title":"n8n FREE AI Agent | Nod Personal Agent Step by Step 2026"},"pinterest-autopilot":{"body":"Pinterest Autopilot FREE — what is the truth? In this video we see step by step how to schedule Pins on Pinterest for FREE and bring traffic to your website — with no false promises. No magic, no guaranteed money — just the right method, with policy.\n\nIn this video you will learn:\n- Pinterest is a search engine — people search and click through to websites\n- The biggest mistake: making Pins but having no website/article\n- Step 1: FREE Pinterest Business account + keyword boards\n- Step 2: 1 article on your website (with our own Karahi example)\n- Step 3: Outline with Muse, then a HUMAN CHECK — fix AI mistakes yourself\n- Step 4: Pin design 1000x1500 (2:3) in Canva FREE, big readable text\n- Step 5: Title SEO (keyword in the first 40 characters) + description\n- Step 6: Native scheduling — 30 days ahead, max 10 Pins at a time\n- Policy warning: AI label, no spam, only approved automation\n- The money truth: income from ads/affiliate is possible but there is NO GUARANTEE\n\n📌 Example used in this video: \"15-Minute Chicken Karahi (Beginner)\" — our own original article outline and 3 original Pin titles/descriptions (available in script-and-slides.md). This is only an outline for learning, not a tested recipe. Always cook chicken fully (74°C / 165°F, no pink parts) and check quantities/time yourself.\n\n🤖 AI Disclosure: This video's script outline, slides, voiceover (TTS) and example Pin designs were made with the help of AI tools and used after human review. Turn ON YouTube's \"AI-generated content\" disclosure at upload.\n\n💰 Earnings Disclaimer: There is NO earnings promise or guarantee in this video. Income from ads/affiliate is different for every person — it takes hard work, time and consistency, and results are not guaranteed. Any tool's FREE limits can change over time — always check official pricing/policy pages.\n\n⚠️ Policy Note: Always check Pinterest's current Community Guidelines and AI-content policy yourself. Avoid spam, deceptive or repetitive content and unapproved automation. Use the \"Modified with AI\" label where required.\n\nSubscribe to NextGen Lab — new tech videos every week!\n\n#Pinterest #PinterestMarketing #FreeTools #AI #NextGenLab #Blogging #Canva #PinterestTips","chapters":[["0:00","Hook — Pinterest Autopilot? Know the Truth"],["0:18","Pinterest Is a Search Engine"],["0:34","The Biggest Mistake"],["0:52","Step 1: Business Account + Keyword Boards"],["1:09","Step 2: Website + 1 Article (Karahi Example)"],["1:29","Step 3: Muse Outline + Human Check"],["1:45","Step 4: Pin Design 1000x1500 — Canva FREE"],["2:03","Step 5: Title SEO + Description"],["2:19","Step 6: Schedule — 30 Days Ahead"],["2:37","Policy Warning: AI Label, No Spam"],["2:53","The Money Truth — No Guarantee"],["3:10","Summary + Subscribe NextGen Lab"]],"title":"Pinterest Autopilot FREE | Pins + Website with an AI Agent — Guide"},"whatsapp-bot-n8n":{"body":"Build a WhatsApp Automation Bot with n8n for FREE — a complete step-by-step guide!\n\nLearn in simple language in this video (official WhatsApp Business Cloud API only):\n✅ What will the bot do? Customer Message → n8n Workflow → Auto Reply\n✅ What you need: Meta Developer Account, n8n, a Business Number (a personal number will not work)\n✅ Step 1: Create a Meta Business App (developers.facebook.com)\n✅ Step 2: WhatsApp Product + Phone Number ID + WABA ID\n✅ Step 3: Token — Temporary vs Permanent (System User) warning\n✅ Step 4: 2 Credentials in n8n (Access Token + OAuth2)\n✅ Step 5: WhatsApp Trigger Node (Messages Event)\n✅ Step 6: Webhook + Verify Token + Subscribe Messages\n✅ Step 7: IF Node + Send Message Flow\n✅ Step 8: Test Message + common mistakes\n\n⚠️ SAFETY / META POLICY NOTE:\n- Never share your Token or App Secret with anyone. Keep them only in n8n Credentials.\n- Temporary tokens expire — for production, create a Permanent System User token.\n- Only reply to people who messaged you / opted in. Never spam.\n- Respect Meta's 24-hour window; outside the window use only Approved Templates. Always check the current Meta policy before use.\n\nSubscribe to NextGen Lab!\n\n#WhatsAppBot #n8n #Automation #WhatsAppAPI #NextGenLab #Tech","chapters":[["0:00","WhatsApp Bot n8n FREE — Intro"],["0:16","What Will the Bot Do? Auto Reply Flow"],["0:33","What You Need (Meta, n8n, Number)"],["0:51","Step 1: Create a Meta App"],["1:08","Step 2: WhatsApp Product + IDs"],["1:24","Step 3: Token Warning (Temporary vs Permanent)"],["1:40","Step 4: n8n Credentials"],["1:58","Step 5: WhatsApp Trigger Node"],["2:17","Step 6: Webhook + Verify Token"],["2:35","Step 7: IF + Send Message Flow"],["2:53","Step 8: Test + Common Mistakes"],["3:11","Summary + Subscribe"]],"title":"WhatsApp Bot n8n FREE | Step by Step Complete Guide 2026"}}
+{
+ "claude-animated-videos-free": {
+  "body": "How do you make animated videos with Claude for FREE? Understand the honest way step by step in this video — no false claims.\n\n⚠️ HONEST NOTE (must read): Claude alone does NOT render video. Claude writes the script, storyboard and code (text out). The actual video is rendered on your own computer by free tools — Remotion / Manim + FFmpeg. The voice comes separately (your own voice or free TTS). The automatic Claude Code method needs a PAID plan; the free method is manual copy-paste (Claude free chat + your own PC).\n\nUnderstand in simple language in this video:\n✅ The truth: Claude is not a video model, it writes code\n✅ Full workflow: Script → Storyboard → Code → Render\n✅ Step 1: Write the brief (audience, time, 9:16, style)\n✅ Step 2: Script from Claude free chat (prompt file comes with the video)\n✅ Step 3: Storyboard table first, code later\n✅ Step 4: Remotion vs Manim — which tool, when?\n✅ Step 5: Test the first scene, then move ahead\n✅ Step 6: Voice + captions\n✅ Step 7: Render a 1080x1920 MP4 with FFmpeg\n✅ Limits: Claude Code is paid, free chat limits, check your facts\n\nIn the next video we will build the first animated scene. Subscribe to NextGen Lab!\n\n#ClaudeAI #AnimatedVideo #FreeAI #Remotion #Manim #NextGenLab #Tech",
+  "chapters": [
+   [
+    "0:00",
+    "Hook — Animated Video with Claude for FREE?"
+   ],
+   [
+    "0:20",
+    "The Truth — Claude Does Not Make Videos"
+   ],
+   [
+    "0:39",
+    "The Full Workflow"
+   ],
+   [
+    "0:56",
+    "Step 1 — Write the Brief"
+   ],
+   [
+    "1:16",
+    "Step 2 — Script (Claude Free Chat)"
+   ],
+   [
+    "1:35",
+    "Step 3 — Storyboard Table"
+   ],
+   [
+    "1:54",
+    "Step 4 — Choose a Tool (Remotion vs Manim)"
+   ],
+   [
+    "2:19",
+    "Step 5 — Test the First Scene"
+   ],
+   [
+    "2:37",
+    "Step 6 — Voice + Captions"
+   ],
+   [
+    "2:55",
+    "Step 7 — Render MP4 (FFmpeg)"
+   ],
+   [
+    "3:14",
+    "Mistakes / Limits — Be Careful"
+   ],
+   [
+    "3:31",
+    "Summary + Subscribe"
+   ]
+  ],
+  "title": "Animated Videos with Claude for FREE | The Honest Way, Step by Step 2026"
+ },
+ "claude-code-free-guide": {
+  "body": "Is Claude Code FREE? The truth is: Claude Code has no free tier. The free plan is only for chat.\n\nUnderstand in simple language in this video:\n✅ Answer: Claude Code is not included in the free plan\n✅ What does Claude Code do? Reads code, edits files, runs commands\n✅ $0 start: coding with free chat (manual method — this is not Claude Code)\n✅ First step: free account + your first code prompt, step by step\n✅ Console test credit: a small one-time credit, not monthly (check the dashboard)\n✅ Open Source program: for qualifying maintainers, spots are limited\n✅ Cheapest legit option: Pro $20/month (Nov 2026; yearly ~$17/month)\n✅ API pay-per-token + spend cap safety\n⚠️ Scam warning: \"Unlimited free tokens\" and shared accounts are lies — your account can get banned\n\n⚠️ Prices are from November 2026 and can change. Always check the official pricing page before buying:\nClaude Pricing: https://claude.com/pricing\nClaude for Open Source: verify eligibility on the official site (spots limited)\n\nSubscribe to NextGen Lab — truth in every video, no scams!\n\n#ClaudeCode #ClaudeAI #AIcoding #NextGenLab #Tech #Beginner",
+  "chapters": [
+   [
+    "00:00",
+    "Claude Code FREE? The Truth"
+   ],
+   [
+    "00:18",
+    "Answer: Not in the Free Plan"
+   ],
+   [
+    "00:35",
+    "What Claude Code Does"
+   ],
+   [
+    "00:50",
+    "Coding with Free Chat (Manual)"
+   ],
+   [
+    "01:05",
+    "First Step: Free Account + Prompt"
+   ],
+   [
+    "01:24",
+    "Console Test Credit (One-Time)"
+   ],
+   [
+    "01:41",
+    "Open Source Program"
+   ],
+   [
+    "01:58",
+    "Cheapest Option: Pro $20"
+   ],
+   [
+    "02:16",
+    "API Pay-Per-Token + Spend Cap"
+   ],
+   [
+    "02:32",
+    "Scam Warning"
+   ],
+   [
+    "02:49",
+    "Which Option Is Right for You"
+   ],
+   [
+    "03:04",
+    "Summary + Subscribe"
+   ]
+  ],
+  "title": "Claude Code FREE? The Truth | Start from $0, Pro $20 Guide 2026"
+ },
+ "gemini-neon-explained": {
+  "body": "Google's new AI model Gemini 4 Neon is here — but is it FREE? In this video we share the full truth from verified information on the official Google blog: what Neon is, how it differs from Hydrogen and Carbon, the API price ($3/$15 per 1M tokens, 1M context), who gets it in the Gemini app, and what free users get. No bypass tricks, only the truth.\n\nAt the end of the video there is a 5-point final checklist so you can decide yourself whether Neon is right for you.\n\nNote: Benchmark scores are Google/vendor-reported. Prices and access can change — check the official page. Screens are recreated, with dummy data.\n\nOfficial source:\nhttps://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/\nGemini app: https://gemini.google.com\nGoogle AI Studio: https://aistudio.google.com\n\nLanguage: English article (video: Urdu/Hindi)\nAI disclosure: Yes (AI voice + AI images + recreated screens)\nCategory: Science & Technology\nMade for kids: No\n\n────────────────────\nThis video contains AI-generated visuals and synthetic voice.\nOriginal content by NextGen Lab — made for education, not copied from any channel.\nResearch and Direct by @aliadjaffri\n© All rights reserved by @aliadjaffri\n\n#GeminiNeon #Gemini4 #GoogleAI #AIModels #NextGenLab #AIExplained",
+  "chapters": [
+   [
+    "00:00",
+    "Neon Is Here — Free or Paid?"
+   ],
+   [
+    "00:22",
+    "First, the Truth: It Is Not Free"
+   ],
+   [
+    "00:41",
+    "What is Gemini 4 Neon?"
+   ],
+   [
+    "01:00",
+    "Hydrogen vs Neon vs Carbon"
+   ],
+   [
+    "01:18",
+    "API Price: $3/$15, 1M Context"
+   ],
+   [
+    "01:37",
+    "Who Gets It in the Gemini App?"
+   ],
+   [
+    "01:52",
+    "Access for Developers"
+   ],
+   [
+    "02:09",
+    "What Can It Do in Coding?"
+   ],
+   [
+    "02:27",
+    "Knowledge Work: Reports, PDFs, Charts"
+   ],
+   [
+    "02:44",
+    "Science and Research"
+   ],
+   [
+    "03:02",
+    "The Benchmark Truth"
+   ],
+   [
+    "03:17",
+    "Cyber Defense (Fairwind)"
+   ],
+   [
+    "03:31",
+    "Thinking Levels and Cost"
+   ],
+   [
+    "03:47",
+    "What Do Free Users Get?"
+   ],
+   [
+    "04:03",
+    "The Verdict: Who Is It For?"
+   ],
+   [
+    "04:20",
+    "Final Checklist"
+   ]
+  ],
+  "title": "What is Gemini 4 Neon? | Google's New Model — Free or Paid? The Truth"
+ },
+ "gpt-62-astra-vs-sol": {
+  "body": "OpenAI's new models GPT-6.2 Astra and GPT-6.2 Sol are here — but which model is best for you? Watch the full comparison in this video: launch details, what Astra vs Sol do, API prices ($8 vs $2), coding performance, the Chat tab update, and what you get on which plan. There is also a final checklist at the end so you can decide yourself.\n\nNote: All benchmark numbers in this video are OpenAI's own (vendor-reported). Prices keep changing — always check the official pricing page before use. These models are for paid plans (Plus/Pro/Business/Enterprise/Edu); they are not available on Free/Go plans yet. Screens shown in the video are recreated demos (dummy data only).\n\nOFFICIAL LINKS (official sources only)\nOpenAI Blog — Introducing GPT-6.2 Astra and Sol: https://openai.com/index/introducing-gpt-6-2-astra-sol/\nOpenAI Community — GPT-6.2 Astra and Sol are now available: https://community.openai.com/t/gpt-6-2-astra-and-sol-are-now-available/1417531\n\n────────────────────\nThis video contains AI-generated visuals and synthetic voice.\nOriginal content by NextGen Lab — made for education, not copied from any channel.\nResearch and Direct by @aliadjaffri\n© All rights reserved by @aliadjaffri\n\n#GPT62 #ChatGPT #OpenAI #AstraVsSol #NextGenLab #AIComparison",
+  "chapters": [
+   [
+    "0:00",
+    "Which One Is Best?"
+   ],
+   [
+    "0:25",
+    "Launch Details — 17 Nov 2026"
+   ],
+   [
+    "0:51",
+    "What is Astra?"
+   ],
+   [
+    "1:16",
+    "What Astra Does"
+   ],
+   [
+    "1:39",
+    "Astra Pricing ($8/$40)"
+   ],
+   [
+    "2:05",
+    "What is Sol?"
+   ],
+   [
+    "2:32",
+    "Sol's Coding"
+   ],
+   [
+    "2:57",
+    "Sol Pricing ($2/$10)"
+   ],
+   [
+    "3:22",
+    "Full Comparison"
+   ],
+   [
+    "3:46",
+    "Chat Tab Update — 23 Nov"
+   ],
+   [
+    "4:15",
+    "Who Gets It? (Plans)"
+   ],
+   [
+    "4:39",
+    "How to Decide?"
+   ],
+   [
+    "5:02",
+    "The Benchmark Truth"
+   ],
+   [
+    "5:25",
+    "Safety and Limits"
+   ],
+   [
+    "5:52",
+    "The Cost Breakdown"
+   ],
+   [
+    "6:16",
+    "Full Summary (Final Checklist)"
+   ]
+  ],
+  "title": "GPT-6.2 Astra vs Sol | The New ChatGPT Models — Which One Is Best?"
+ },
+ "n8n-kya-hai": {
+  "body": "What is n8n and how does automation work? In this video you will understand in simple language:\nwhat a Trigger is, how Actions / Nodes work, and how to add an AI Agent to a workflow.\n\nIf you are a beginner and want to learn automation without code, this video is for you.\n\nTell us in the comments: what is the first task you would like to automate with n8n?\n\n#n8n #n8nAutomation #AIAutomation #NoCode #NextGenLab",
+  "chapters": [
+   [
+    "00:00",
+    "What is n8n?"
+   ],
+   [
+    "00:30",
+    "Workflow, Trigger and Nodes"
+   ],
+   [
+    "01:15",
+    "Data in the form of items"
+   ],
+   [
+    "02:00",
+    "Gmail, Google Sheets and HTTP Request example"
+   ],
+   [
+    "02:40",
+    "AI Agent and IF node"
+   ],
+   [
+    "03:00",
+    "Summary — Trigger -> Nodes -> Result"
+   ]
+  ],
+  "title": "What is n8n? Complete Automation in 5 Minutes | n8n Tutorial for Beginners"
+ },
+ "n8n-vs-zapier": {
+  "body": "n8n vs Zapier — which one is FREE and which one will cost you more?\n\nIn this video, understand in simple language:\n✅ What is Zapier? 10,000+ apps, no-code\n✅ Zapier pricing: FREE 100 tasks, $19.99 / 750 tasks\n✅ What is n8n? Self-host FREE, unlimited\n✅ n8n pricing: Cloud €20 / 2,500 executions\n✅ AI Agent in both — which is cheaper?\n✅ The verdict: which one for beginners, which one for free power?\n\n⚠️ Prices are from November 2026 and can change. Always check the official pricing pages before deciding:\nn8n: https://n8n.io/pricing\nZapier: https://zapier.com/pricing\n\nIn the next video we will build our first automation in n8n. Subscribe to NextGen Lab!\n\n#n8n #Zapier #Automation #AI #NextGenLab #Tech",
+  "chapters": [],
+  "title": "n8n vs Zapier | Which One Is FREE? Beginners Guide 2026"
+ },
+ "nod-personal-ai-agent": {
+  "body": "n8n FREE AI Agent — what is Nod and how do you set it up?\n\nUnderstand step by step in this video:\n✅ What is Nod? (a standalone app, separate from n8n)\n✅ What can Nod do? Gmail, Calendar, Browser, Files\n✅ Step 1: System check (Mac macOS 14+, Windows 11 + WSL2)\n✅ Step 2: Download only from nod.n8n.io\n✅ Step 3: Install + Get Started\n✅ Step 4: Connect a model — FREE Ollama vs Paid API/Plan (the app is free, the model may cost extra)\n✅ Step 5: Connect apps (Gmail, Google Calendar, Slack)\n✅ Step 6: First task (invoice reminder / meeting brief)\n✅ Safety: Nod asks first, Vault backup, never share your keys\n\n⚠️ Check the official site, the preview changes fast: Nod is still a research preview (fast changes came in Nov 2026). Always check the latest version on the official site:\nDownload: https://nod.n8n.io\nDocs: https://nod.n8n.io/docs/\nCode: https://github.com/n8n-io/nod\n\nFirst understand n8n: Sample 01 n8n tutorial (YouTube 8cKYKOcd0F8)\n\nNext video: a complete WhatsApp Automation Bot with n8n, step by step. Subscribe to NextGen Lab!\n\n#n8n #Nod #AIAgent #FreeAI #Automation #NextGenLab #Tech",
+  "chapters": [
+   [
+    "0:00",
+    "Hook — Nod FREE Agent"
+   ],
+   [
+    "0:17",
+    "What is Nod? (Not n8n)"
+   ],
+   [
+    "0:38",
+    "What can Nod do?"
+   ],
+   [
+    "0:56",
+    "Step 1 — System Check"
+   ],
+   [
+    "1:16",
+    "Step 2 — Download"
+   ],
+   [
+    "1:36",
+    "Step 3 — Install / Get Started"
+   ],
+   [
+    "1:54",
+    "Step 4 — Connect a Model (FREE Ollama vs Paid)"
+   ],
+   [
+    "2:12",
+    "Step 5 — Connect Apps"
+   ],
+   [
+    "2:29",
+    "Step 6 — First Task"
+   ],
+   [
+    "2:47",
+    "Safety — Vault & Keys"
+   ],
+   [
+    "3:03",
+    "Pro Tip — Laptop Sleep / Research Preview"
+   ],
+   [
+    "3:20",
+    "Summary + Subscribe"
+   ]
+  ],
+  "title": "n8n FREE AI Agent | Nod Personal Agent Step by Step 2026"
+ },
+ "pinterest-autopilot": {
+  "body": "Pinterest Autopilot FREE — what is the truth? In this video we see step by step how to schedule Pins on Pinterest for FREE and bring traffic to your website — with no false promises. No magic, no guaranteed money — just the right method, with policy.\n\nIn this video you will learn:\n- Pinterest is a search engine — people search and click through to websites\n- The biggest mistake: making Pins but having no website/article\n- Step 1: FREE Pinterest Business account + keyword boards\n- Step 2: 1 article on your website (with our own Karahi example)\n- Step 3: Outline with Muse, then a HUMAN CHECK — fix AI mistakes yourself\n- Step 4: Pin design 1000x1500 (2:3) in Canva FREE, big readable text\n- Step 5: Title SEO (keyword in the first 40 characters) + description\n- Step 6: Native scheduling — 30 days ahead, max 10 Pins at a time\n- Policy warning: AI label, no spam, only approved automation\n- The money truth: income from ads/affiliate is possible but there is NO GUARANTEE\n\n📌 Example used in this video: \"15-Minute Chicken Karahi (Beginner)\" — our own original article outline and 3 original Pin titles/descriptions (available in script-and-slides.md). This is only an outline for learning, not a tested recipe. Always cook chicken fully (74°C / 165°F, no pink parts) and check quantities/time yourself.\n\n🤖 AI Disclosure: This video's script outline, slides, voiceover (TTS) and example Pin designs were made with the help of AI tools and used after human review. Turn ON YouTube's \"AI-generated content\" disclosure at upload.\n\n💰 Earnings Disclaimer: There is NO earnings promise or guarantee in this video. Income from ads/affiliate is different for every person — it takes hard work, time and consistency, and results are not guaranteed. Any tool's FREE limits can change over time — always check official pricing/policy pages.\n\n⚠️ Policy Note: Always check Pinterest's current Community Guidelines and AI-content policy yourself. Avoid spam, deceptive or repetitive content and unapproved automation. Use the \"Modified with AI\" label where required.\n\nSubscribe to NextGen Lab — new tech videos every week!\n\n#Pinterest #PinterestMarketing #FreeTools #AI #NextGenLab #Blogging #Canva #PinterestTips",
+  "chapters": [
+   [
+    "0:00",
+    "Hook — Pinterest Autopilot? Know the Truth"
+   ],
+   [
+    "0:18",
+    "Pinterest Is a Search Engine"
+   ],
+   [
+    "0:34",
+    "The Biggest Mistake"
+   ],
+   [
+    "0:52",
+    "Step 1: Business Account + Keyword Boards"
+   ],
+   [
+    "1:09",
+    "Step 2: Website + 1 Article (Karahi Example)"
+   ],
+   [
+    "1:29",
+    "Step 3: Muse Outline + Human Check"
+   ],
+   [
+    "1:45",
+    "Step 4: Pin Design 1000x1500 — Canva FREE"
+   ],
+   [
+    "2:03",
+    "Step 5: Title SEO + Description"
+   ],
+   [
+    "2:19",
+    "Step 6: Schedule — 30 Days Ahead"
+   ],
+   [
+    "2:37",
+    "Policy Warning: AI Label, No Spam"
+   ],
+   [
+    "2:53",
+    "The Money Truth — No Guarantee"
+   ],
+   [
+    "3:10",
+    "Summary + Subscribe NextGen Lab"
+   ]
+  ],
+  "title": "Pinterest Autopilot FREE | Pins + Website with an AI Agent — Guide"
+ },
+ "whatsapp-bot-n8n": {
+  "body": "Build a WhatsApp Automation Bot with n8n for FREE — a complete step-by-step guide!\n\nLearn in simple language in this video (official WhatsApp Business Cloud API only):\n✅ What will the bot do? Customer Message → n8n Workflow → Auto Reply\n✅ What you need: Meta Developer Account, n8n, a Business Number (a personal number will not work)\n✅ Step 1: Create a Meta Business App (developers.facebook.com)\n✅ Step 2: WhatsApp Product + Phone Number ID + WABA ID\n✅ Step 3: Token — Temporary vs Permanent (System User) warning\n✅ Step 4: 2 Credentials in n8n (Access Token + OAuth2)\n✅ Step 5: WhatsApp Trigger Node (Messages Event)\n✅ Step 6: Webhook + Verify Token + Subscribe Messages\n✅ Step 7: IF Node + Send Message Flow\n✅ Step 8: Test Message + common mistakes\n\n⚠️ SAFETY / META POLICY NOTE:\n- Never share your Token or App Secret with anyone. Keep them only in n8n Credentials.\n- Temporary tokens expire — for production, create a Permanent System User token.\n- Only reply to people who messaged you / opted in. Never spam.\n- Respect Meta's 24-hour window; outside the window use only Approved Templates. Always check the current Meta policy before use.\n\nSubscribe to NextGen Lab!\n\n#WhatsAppBot #n8n #Automation #WhatsAppAPI #NextGenLab #Tech",
+  "chapters": [
+   [
+    "0:00",
+    "WhatsApp Bot n8n FREE — Intro"
+   ],
+   [
+    "0:16",
+    "What Will the Bot Do? Auto Reply Flow"
+   ],
+   [
+    "0:33",
+    "What You Need (Meta, n8n, Number)"
+   ],
+   [
+    "0:51",
+    "Step 1: Create a Meta App"
+   ],
+   [
+    "1:08",
+    "Step 2: WhatsApp Product + IDs"
+   ],
+   [
+    "1:24",
+    "Step 3: Token Warning (Temporary vs Permanent)"
+   ],
+   [
+    "1:40",
+    "Step 4: n8n Credentials"
+   ],
+   [
+    "1:58",
+    "Step 5: WhatsApp Trigger Node"
+   ],
+   [
+    "2:17",
+    "Step 6: Webhook + Verify Token"
+   ],
+   [
+    "2:35",
+    "Step 7: IF + Send Message Flow"
+   ],
+   [
+    "2:53",
+    "Step 8: Test + Common Mistakes"
+   ],
+   [
+    "3:11",
+    "Summary + Subscribe"
+   ]
+  ],
+  "title": "WhatsApp Bot n8n FREE | Step by Step Complete Guide 2026"
+ },
+ "chatgpt-academic-researchers": {
+  "title": "ChatGPT Plus FREE? The Truth About OpenAI's Academic Researchers Program 2026",
+  "body": "Can you really get ChatGPT Plus for free? OpenAI's \"ChatGPT for Academic Researchers\" program gives eligible academic researchers 3 free Plus seats — but it is not for everyone.\n\nIn this video: what the program is, who is eligible and who is not, how to apply, and what precautions to take. At the end, a simple 3-question eligibility check.\n\nOfficial links (trust only these):\nOpenAI Help Center: https://help.openai.com/articles/20001406-chatgpt-for-academic-researchers\nOpenAI Researcher Access: https://openai.com/science/researcher-access/\n\nSubscribe to NextGen Lab for honest, verified AI tool guides in Urdu/Hindi.",
+  "chapters": [
+   [
+    "00:00",
+    "ChatGPT Plus free?"
+   ],
+   [
+    "00:12",
+    "What is in this video"
+   ],
+   [
+    "00:27",
+    "What is the program?"
+   ],
+   [
+    "00:43",
+    "What is the reward?"
+   ],
+   [
+    "00:58",
+    "The numbers"
+   ],
+   [
+    "01:15",
+    "Who is eligible?"
+   ],
+   [
+    "01:31",
+    "Seven eligible fields"
+   ],
+   [
+    "01:47",
+    "Who is NOT eligible?"
+   ],
+   [
+    "02:03",
+    "How to apply"
+   ],
+   [
+    "02:21",
+    "After approval"
+   ],
+   [
+    "02:36",
+    "How many seats, until when?"
+   ],
+   [
+    "02:49",
+    "Not eligible? What to do"
+   ],
+   [
+    "03:05",
+    "Three questions — eligibility check"
+   ]
+  ]
+ }
+}
